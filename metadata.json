@@ -1,0 +1,6 @@
+{
+  "name": "NovaMart",
+  "description": "Flagship electronics, laptops, mobile phones, home appliances, fashion, and everyday accessories storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
